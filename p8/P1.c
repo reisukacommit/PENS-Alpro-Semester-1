@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int OddEvenTest(int b)
+{
+    int a;
+    a = b % 2;
+    return a;
+}
+
+int main()
+{
+    int a = 5, hasil;
+    hasil = OddEvenTest(a);
+    printf("a=%d; hasil=%d\n", a, hasil);
+    return 0;
+}

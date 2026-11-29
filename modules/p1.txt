@@ -1,0 +1,169 @@
+                   PRAKTIKUM 1
+            ALGORITMA DAN FLOWCHART
+
+A. TUJUAN
+   1. Mampu memahami persoalan
+   2. Mendesain penyelesaian persoalan ke dalam algoritma
+   3. Menotasikan algoritma yang sudah dibuat menggunakan notasi flowchart
+
+
+B. DASAR TEORI
+Beberapa langkah dalam proses pembuatan suatu program atau software :
+1. Mendefinisikan masalah dan menganalisanya
+   Langkah awal yang harus dilakukan adalah mengidentifikasikan masalah antara lain
+   tujuan dari pembuatan program, parameter-parameter yang digunakan, fasilitas apa
+   saja yang akan disediakan oleh program. Kemudian menentukan metode atau
+   algoritma apa yang akan diterapkan untuk menyelesaikan masalah tersebut dan
+   terakhir menentukan bahasa program yang digunakan untuk pembuatan program.
+2. Merealisasikan dengan langkah-langkah berikut :
+
+                           Start
+
+
+
+                         Desain
+                 Algoritma & Flowchart
+
+
+
+                    Menulis program
+
+
+
+               Test Kebenaran Program
+
+
+
+                      Dokumentasi
+
+
+
+                           Arsip
+
+
+
+
+Praktikum Dasar Programming
+Mike Yuliana-PENS ITS                                                          1
+Algoritma
+Algoritma adalah urutan langkah-langkah logika yang menyatakan suatu tugas dalam
+menyelesaikan suatu masalah atau problem.
+
+Contoh : Buat algoritma untuk menentukan apakah suatu bilangan merupakan bilangan
+ganjil atau bilangan genap.
+
+Algoritmanya :
+1. Masukkan sebuah bilangan sembarang
+2. Bagi bilangan tersebut dengan bilangan 2
+3. Hitung sisa hasil bagi pada langkah 2.
+4. Bila sisa hasil bagi sama dengan 0 maka bilangan itu adalah bilangan genap tetapi
+   bila sisa hasil bagi sama dengan 1 maka bilangan itu adalah bilangan ganjil.
+
+       SIMBOL                      NAMA                         FUNGSI
+
+
+                               TERMINATOR               Permulaan/akhir program
+
+
+                                GARIS ALIR
+                                                           Arah aliran program
+                               (FLOW LINE)
+
+                                                            Proses inisialisasi/
+                              PREPARATION
+                                                          pemberian harga awal
+
+                                                           Proses perhitungan/
+                                  PROSES
+                                                         proses pengolahan data
+
+                                                        Proses input/output data,
+                          INPUT/OUTPUT DATA
+                                                          parameter, informasi
+
+                                                         Permulaan sub program/
+                          PREDEFINED PROCESS
+                                                         proses menjalankan sub
+                             (SUB PROGRAM)
+                                                                 program
+                                                        Perbandingan pernyataan,
+                                                         penyeleksian data yang
+                                 DECISION
+                                                               memberikan
+                                                          pilihan untuk langkah
+
+
+Praktikum Dasar Programming
+Mike Yuliana-PENS ITS                                                              2
+                                                                 selanjutnya
+
+
+
+                                                         Penghubung bagian-bagian
+                                  ON PAGE                         flowchart
+                                CONNECTOR                  yang berada pada satu
+                                                                  halaman
+                                                         Penghubung bagian-bagian
+                                  OFF PAGE                        flowchart
+                                CONNECTOR                yang berada pada halaman
+                                                                  berbeda
+
+
+Dari contoh algoritma di atas tentang menentukan apakah suatu bilangan adalah bilangan
+ganjil atau bilangan genap, flowchart dari program adalah sebagai berikut :
+
+
+
+         Start                              A
+
+
+          Input
+       Bilangan                         Apakah               T
+                                        Sisa = 0
+
+
+      Hitung sisa                               Y
+     bagi antara                        Cetak                    Cetak
+      bilangan                          Genap                    Ganjil
+      dengan 2
+
+
+                                           End
+           A
+
+
+
+
+C. PERCOBAAN
+Untuk semua persoalan di bawah ini, desainlah algoritma dan flowchartnya :
+1. Menghitung luas lingkaran dan mencetak hasilnya
+
+
+Praktikum Dasar Programming
+Mike Yuliana-PENS ITS                                                              3
+2. Proses pengiriman email, jika email tidak terkirim maka akan dilakukan proses
+    pengiriman email lagi.
+3. Proses melakukan panggilan telepon, jika tidak diangkat maka dilakukan panggilan
+    telepon lagi.
+4. Perusahaan daerah air minum menentukan tarif per m3 air berdasarkan ketentuan
+    sebagai berikut:
+
+
+                       Air(m3)                               Tarif per m3
+                        0-15                                     300
+                        >15                                      650
+     Buatlah program yang membaca jumlah pemakaian air, untuk menghitung biaya
+     yang harus dibayar dan menampilkan hasilnya di layar.
+5. Buatlah program untuk menjumlahkan bilangan 1 sampai 10, tapi yang dijumlahkan
+    bilangan ganjil saja.
+
+E. LAPORAN RESMI
+1. Mengalikan 2 buah bilangan dan mencetak hasilnya
+2. Memainkan VCD film tertentu ke VCD player
+
+
+
+
+Praktikum Dasar Programming
+Mike Yuliana-PENS ITS                                                            4
+
